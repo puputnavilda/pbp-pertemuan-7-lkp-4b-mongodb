@@ -1,0 +1,23 @@
+### Alternatif pengujian (ekstensi REST Client VS Code)
+### Ganti ID_MENU dengan nilai _id dari hasil POST
+
+### 1. GET semua
+GET http://localhost:3000/api/menu
+
+### 2. POST
+POST http://localhost:3000/api/menu
+Content-Type: application/json
+
+{ "nama": "Es Teh Manis", "harga": 8000, "kategori": "minuman" }
+
+### 3. GET by id
+GET http://localhost:3000/api/menu/ID_MENU
+
+### 4. PUT
+PUT http://localhost:3000/api/menu/ID_MENU
+Content-Type: application/json
+
+{ "harga": 10000 }
+
+### 5. DELETE
+DELETE http://localhost:3000/api/menu/ID_MENU

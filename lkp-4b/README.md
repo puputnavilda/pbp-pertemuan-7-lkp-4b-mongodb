@@ -127,3 +127,4 @@ Screenshot ada di folder `screenshots/`:
 | `07-data-persisten.png` | Data masih ada setelah server di-restart |
 | `08-error-404.png` | GET menu yang sudah dihapus (404) |
 | `09-error-400.png` | POST dengan harga negatif ditolak (400) |
+Repository: https://github.com/puputnavilda/pbp-pertemuan-7-lkp-4b-mongodb
